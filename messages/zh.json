@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "首页",
+    "products": "产品中心",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "getQuote": "获取报价"
+  },
+  "hero": {
+    "title": "专业电脑包制造商",
+    "subtitle": "高品质电脑包批发出口，支持OEM/ODM定制服务",
+    "cta": "浏览产品",
+    "contactUs": "联系我们"
+  },
+  "products": {
+    "title": "产品展示",
+    "subtitle": "满足各种需求的高品质电脑包",
+    "viewAll": "查看全部产品",
+    "categories": {
+      "backpack": "电脑背包",
+      "sleeve": "电脑内胆包",
+      "messenger": "电脑单肩包",
+      "briefcase": "公文包"
+    }
+  },
+  "product": {
+    "material": "材质",
+    "size": "尺寸",
+    "colors": "颜色",
+    "moq": "起订量",
+    "inquire": "立即询盘",
+    "features": "产品特点",
+    "specifications": "规格参数"
+  },
+  "about": {
+    "title": "关于我们",
+    "subtitle": "您值得信赖的电脑包制造合作伙伴",
+    "years": "年行业经验",
+    "products": "件产品销售",
+    "countries": "个服务国家",
+    "title2": "选择我们的理由",
+    "quality": "卓越品质",
+    "qualityDesc": "选用最优质的材料和精湛工艺",
+    "custom": "定制设计",
+    "customDesc": "提供OEM/ODM服务，满足您的独特需求",
+    "price": "工厂价格",
+    "priceDesc": "厂家直销，无中间商赚差价",
+    "delivery": "快速交付",
+    "deliveryDesc": "高效生产，全球发货"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "获取报价和咨询，请随时联系",
+    "name": "您的姓名",
+    "email": "电子邮箱",
+    "company": "公司名称",
+    "phone": "电话号码",
+    "message": "留言内容",
+    "product": "感兴趣的产品",
+    "submit": "发送询盘",
+    "success": "感谢您的咨询！我们会尽快回复您。",
+    "address": "地址",
+    "phoneLabel": "电话",
+    "emailLabel": "邮箱"
+  },
+  "footer": {
+    "about": "关于我们",
+    "products": "产品",
+    "quickLinks": "快速链接",
+    "contact": "联系方式",
+    "copyright": "© 2025 电脑包工厂 版权所有"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "getQuote": "Get Quote"
+  },
+  "hero": {
+    "title": "Professional Laptop Bag Manufacturer",
+    "subtitle": "High-quality computer bags for wholesale and export. Custom designs with OEM/ODM services available.",
+    "cta": "View Products",
+    "contactUs": "Contact Us"
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Premium quality laptop bags for every need",
+    "viewAll": "View All Products",
+    "categories": {
+      "backpack": "Laptop Backpacks",
+      "sleeve": "Laptop Sleeves",
+      "messenger": "Messenger Bags",
+      "briefcase": "Briefcases"
+    }
+  },
+  "product": {
+    "material": "Material",
+    "size": "Size",
+    "colors": "Colors",
+    "moq": "MOQ",
+    "inquire": "Inquire Now",
+    "features": "Features",
+    "specifications": "Specifications"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Your trusted laptop bag manufacturing partner",
+    "years": "Years of Experience",
+    "products": "Products Sold",
+    "countries": "Countries Served",
+    "title2": "Why Choose Us",
+    "quality": "Premium Quality",
+    "qualityDesc": "Only the finest materials and craftsmanship",
+    "custom": "Custom Design",
+    "customDesc": "OEM/ODM services for your unique requirements",
+    "price": "Factory Price",
+    "priceDesc": "Direct from manufacturer, no middleman",
+    "delivery": "Fast Delivery",
+    "deliveryDesc": "Efficient production and shipping worldwide"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch for inquiries and quotes",
+    "name": "Your Name",
+    "email": "Email Address",
+    "company": "Company Name",
+    "phone": "Phone Number",
+    "message": "Your Message",
+    "product": "Product of Interest",
+    "submit": "Send Inquiry",
+    "success": "Thank you! Your inquiry has been sent successfully.",
+    "address": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email"
+  },
+  "footer": {
+    "about": "About Us",
+    "products": "Products",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "copyright": "© 2025 Laptop Bag Factory. All rights reserved."
+  }
+}
